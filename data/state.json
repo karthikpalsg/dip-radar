@@ -904,7 +904,7 @@
   "LITE": {
    "status": "watch",
    "analyst_score": -50.0,
-   "composite": 53.2,
+   "composite": 52.5,
    "last_alert": "2026-10-21 18:47",
    "last_alert_composite": 66.6,
    "target_history": [
@@ -997,7 +997,7 @@
    "prev_status": "watch",
    "earnings_date": "2027-02-02",
    "days_to_earnings": 62,
-   "stop_price": 425.76,
+   "stop_price": 436.34,
    "stop_pct": 25.0
   },
   "TER": {
@@ -1600,7 +1600,7 @@
   "MU": {
    "status": "watch",
    "analyst_score": -30.0,
-   "composite": 63.1,
+   "composite": 62.9,
    "last_alert": "2026-11-10 20:56",
    "last_alert_composite": 81.2,
    "target_history": [
@@ -1725,7 +1725,7 @@
    "prev_status": "watch",
    "earnings_date": "2026-12-17",
    "days_to_earnings": 15,
-   "stop_price": 547.39,
+   "stop_price": 551.05,
    "stop_pct": 25.0
   },
   "MPWR": {
@@ -2307,7 +2307,7 @@
   "MCHP": {
    "status": "watch",
    "analyst_score": -64.0,
-   "composite": 62.7,
+   "composite": 62.4,
    "last_alert": "2026-09-08 17:59",
    "last_alert_composite": 79.8,
    "target_history": [
@@ -2432,8 +2432,8 @@
    "prev_status": "watch",
    "earnings_date": "2027-02-04",
    "days_to_earnings": 64,
-   "stop_price": 50.72,
-   "stop_pct": 17.5
+   "stop_price": 51.29,
+   "stop_pct": 17.4
   },
   "IBM": {
    "status": "watch",
@@ -2812,7 +2812,7 @@
    "prev_status": "watch",
    "earnings_date": "2027-01-21",
    "days_to_earnings": 50,
-   "stop_price": 45.91,
+   "stop_price": 45.98,
    "stop_pct": 13.5
   },
   "CIEN": {
@@ -3691,7 +3691,7 @@
   "STLD": {
    "status": "triggered",
    "analyst_score": 35.0,
-   "composite": 84.6,
+   "composite": 84.5,
    "last_alert": "2026-12-02 14:37",
    "last_alert_composite": 85.0,
    "target_history": [
@@ -3744,7 +3744,7 @@
    "prev_status": "triggered",
    "earnings_date": "2027-01-25",
    "days_to_earnings": 54,
-   "stop_price": 203.11,
+   "stop_price": 202.89,
    "stop_pct": 9.2
   },
   "PWR": {
@@ -4052,7 +4052,7 @@
   "ACN": {
    "status": "watch",
    "analyst_score": 8.0,
-   "composite": 58.2,
+   "composite": 58.3,
    "last_alert": null,
    "last_alert_composite": null,
    "target_history": [
@@ -4077,8 +4077,8 @@
    "prev_status": "watch",
    "earnings_date": "2026-12-17",
    "days_to_earnings": 15,
-   "stop_price": 212.73,
-   "stop_pct": 8.1
+   "stop_price": 213.09,
+   "stop_pct": 8.2
   },
   "PNR": {
    "status": "watch",
@@ -5050,9 +5050,9 @@
    "stop_pct": 8.0
   },
   "LYB": {
-   "status": "triggered",
+   "status": "watch",
    "analyst_score": 38.0,
-   "composite": 80.9,
+   "composite": 71.1,
    "last_alert": "2026-12-02 14:37",
    "last_alert_composite": 80.9,
    "target_history": [
@@ -5067,13 +5067,13 @@
     "dip": true,
     "foundation": true,
     "analyst_turn": true,
-    "rising": true
+    "rising": false
    },
    "last_seen": "2026-12-02 open+1h",
    "prev_status": "triggered",
    "earnings_date": "2027-01-29",
    "days_to_earnings": 58,
-   "stop_price": 52.72,
+   "stop_price": 52.36,
    "stop_pct": 8.0
   },
   "KR": {
@@ -5323,7 +5323,7 @@
   "SNPS": {
    "status": "triggered",
    "analyst_score": 8.0,
-   "composite": 75.0,
+   "composite": 75.5,
    "last_alert": "2026-12-02 14:37",
    "last_alert_composite": 76.6,
    "target_history": [
@@ -5404,7 +5404,7 @@
    "prev_status": "triggered",
    "earnings_date": "2026-12-08",
    "days_to_earnings": 6,
-   "stop_price": 378.99,
+   "stop_price": 380.68,
    "stop_pct": 10.3
   },
   "TKO": {
@@ -5833,7 +5833,7 @@
   "ADI": {
    "status": "triggered",
    "analyst_score": 10.0,
-   "composite": 81.9,
+   "composite": 81.6,
    "last_alert": "2026-12-02 14:37",
    "last_alert_composite": 81.5,
    "target_history": [
@@ -5886,7 +5886,7 @@
    "prev_status": "triggered",
    "earnings_date": "2027-02-17",
    "days_to_earnings": 77,
-   "stop_price": 287.87,
+   "stop_price": 290.93,
    "stop_pct": 19.4
   },
   "CRH": {
@@ -6550,7 +6550,7 @@
   "DELL": {
    "status": "triggered",
    "analyst_score": 15.0,
-   "composite": 73.8,
+   "composite": 73.7,
    "last_alert": "2026-12-02 14:37",
    "last_alert_composite": 74.1,
    "target_history": [
@@ -6635,7 +6635,7 @@
    "prev_status": "triggered",
    "earnings_date": "2027-02-25",
    "days_to_earnings": 85,
-   "stop_price": 262.41,
+   "stop_price": 262.98,
    "stop_pct": 25.0
   },
   "TDG": {
@@ -6918,7 +6918,7 @@
   "VRT": {
    "status": "triggered",
    "analyst_score": 5.0,
-   "composite": 77.8,
+   "composite": 77.7,
    "last_alert": "2026-12-02 14:37",
    "last_alert_composite": 77.4,
    "target_history": [
@@ -7071,7 +7071,7 @@
    "prev_status": "triggered",
    "earnings_date": "2027-02-10",
    "days_to_earnings": 70,
-   "stop_price": 155.24,
+   "stop_price": 155.88,
    "stop_pct": 21.7
   },
   "DHI": {
@@ -7295,7 +7295,7 @@
   "SMCI": {
    "status": "triggered",
    "analyst_score": 37.0,
-   "composite": 84.5,
+   "composite": 84.2,
    "last_alert": "2026-12-02 15:32",
    "last_alert_composite": 84.5,
    "target_history": [
@@ -7373,10 +7373,10 @@
     "rising": true
    },
    "last_seen": "2026-12-02 open+1h",
-   "prev_status": "watch",
+   "prev_status": "triggered",
    "earnings_date": "2027-02-02",
    "days_to_earnings": 62,
-   "stop_price": 20.27,
+   "stop_price": 20.48,
    "stop_pct": 19.7
   },
   "TEL": {
@@ -9098,13 +9098,13 @@
    "prev_status": "watch",
    "earnings_date": "2027-02-04",
    "days_to_earnings": 64,
-   "stop_price": 412.42,
+   "stop_price": 412.26,
    "stop_pct": 9.5
   },
   "HOOD": {
    "status": "watch",
    "analyst_score": -43.0,
-   "composite": 57.2,
+   "composite": 56.8,
    "last_alert": "2026-10-21 18:47",
    "last_alert_composite": 86.6,
    "target_history": [
@@ -9233,7 +9233,7 @@
    "prev_status": "watch",
    "earnings_date": "2027-02-10",
    "days_to_earnings": 70,
-   "stop_price": 63.28,
+   "stop_price": 63.95,
    "stop_pct": 15.0
   },
   "ETN": {
@@ -9516,7 +9516,7 @@
   "TPL": {
    "status": "triggered",
    "analyst_score": 15.0,
-   "composite": 79.6,
+   "composite": 78.4,
    "last_alert": "2026-12-02 14:37",
    "last_alert_composite": 80.0,
    "target_history": [
@@ -9609,7 +9609,7 @@
    "prev_status": "triggered",
    "earnings_date": "2027-02-17",
    "days_to_earnings": 77,
-   "stop_price": 242.57,
+   "stop_price": 240.3,
    "stop_pct": 11.7
   },
   "NVR": {
@@ -9625,7 +9625,7 @@
   "AXON": {
    "status": "watch",
    "analyst_score": -75.0,
-   "composite": 50.9,
+   "composite": 50.8,
    "last_alert": "2026-09-22 18:11",
    "last_alert_composite": 76.8,
    "target_history": [
@@ -9766,7 +9766,7 @@
    "prev_status": "watch",
    "earnings_date": "2027-02-24",
    "days_to_earnings": 84,
-   "stop_price": 280.71,
+   "stop_price": 281.98,
    "stop_pct": 17.8
   },
   "META": {
@@ -10094,7 +10094,7 @@
   "DVA": {
    "status": "watch",
    "analyst_score": -2.0,
-   "composite": 48.5,
+   "composite": 48.7,
    "last_alert": "2026-09-02 17:58",
    "last_alert_composite": 76.9,
    "target_history": [
@@ -10179,8 +10179,8 @@
    "prev_status": "watch",
    "earnings_date": "2027-02-01",
    "days_to_earnings": 61,
-   "stop_price": 145.66,
-   "stop_pct": 8.8
+   "stop_price": 146.29,
+   "stop_pct": 8.9
   },
   "EIX": {
    "status": "dip",
@@ -10900,7 +10900,7 @@
   "DDOG": {
    "status": "watch",
    "analyst_score": -35.0,
-   "composite": 67.3,
+   "composite": 67.0,
    "last_alert": "2026-09-09 18:44",
    "last_alert_composite": 83.7,
    "target_history": [
@@ -10985,7 +10985,7 @@
    "prev_status": "watch",
    "earnings_date": "2027-02-11",
    "days_to_earnings": 71,
-   "stop_price": 151.52,
+   "stop_price": 153.03,
    "stop_pct": 16.0
   },
   "ALGN": {
@@ -11825,7 +11825,7 @@
   "ROK": {
    "status": "watch",
    "analyst_score": -18.0,
-   "composite": 58.8,
+   "composite": 58.9,
    "last_alert": null,
    "last_alert_composite": null,
    "target_history": [
@@ -11847,11 +11847,11 @@
     "rising": true
    },
    "last_seen": "2026-12-02 open+1h",
-   "prev_status": "dip",
+   "prev_status": "watch",
    "earnings_date": "2027-02-04",
    "days_to_earnings": 64,
-   "stop_price": 352.58,
-   "stop_pct": 12.5
+   "stop_price": 351.74,
+   "stop_pct": 12.6
   },
   "BA": {
    "status": "dip",
@@ -13153,7 +13153,7 @@
   "EXPE": {
    "status": "watch",
    "analyst_score": -36.0,
-   "composite": 61.0,
+   "composite": 62.5,
    "last_alert": "2026-09-11 18:39",
    "last_alert_composite": 83.1,
    "target_history": [
@@ -13246,8 +13246,8 @@
    "prev_status": "watch",
    "earnings_date": "2027-02-11",
    "days_to_earnings": 71,
-   "stop_price": 218.32,
-   "stop_pct": 13.3
+   "stop_price": 220.72,
+   "stop_pct": 13.4
   },
   "PTC": {
    "status": "watch",
@@ -13439,7 +13439,7 @@
   "IT": {
    "status": "watch",
    "analyst_score": 0.0,
-   "composite": 66.0,
+   "composite": 66.7,
    "last_alert": null,
    "last_alert_composite": null,
    "target_history": [
@@ -13468,7 +13468,7 @@
    "prev_status": "watch",
    "earnings_date": "2027-02-02",
    "days_to_earnings": 62,
-   "stop_price": 169.7,
+   "stop_price": 170.7,
    "stop_pct": 8.0
   },
   "GEHC": {
@@ -14158,7 +14158,7 @@
   "LDOS": {
    "status": "watch",
    "analyst_score": -17.0,
-   "composite": 55.8,
+   "composite": 56.8,
    "last_alert": null,
    "last_alert_composite": null,
    "target_history": [
@@ -14219,7 +14219,7 @@
    "prev_status": "watch",
    "earnings_date": "2027-02-09",
    "days_to_earnings": 69,
-   "stop_price": 121.01,
+   "stop_price": 122.0,
    "stop_pct": 8.0
   },
   "KKR": {
@@ -14638,8 +14638,8 @@
   },
   "HBAN": {
    "status": "watch",
-   "analyst_score": -70.0,
-   "composite": 31.0,
+   "analyst_score": -18.0,
+   "composite": 44.3,
    "last_alert": null,
    "last_alert_composite": null,
    "target_history": [
@@ -14654,6 +14654,10 @@
     {
      "d": "2026-10-14",
      "mean": 19.16
+    },
+    {
+     "d": "2026-12-02",
+     "mean": 18.82
     }
    ],
    "notes": [],
@@ -14664,8 +14668,12 @@
     "analyst_turn": false,
     "rising": false
    },
-   "last_seen": "2026-10-14 close-1h",
-   "prev_status": "watch"
+   "last_seen": "2026-12-02 open+1h",
+   "prev_status": "watch",
+   "earnings_date": "2027-01-21",
+   "days_to_earnings": 50,
+   "stop_price": 13.54,
+   "stop_pct": 8.0
   },
   "GS": {
    "status": "watch",
@@ -15437,7 +15445,7 @@
   "ADBE": {
    "status": "watch",
    "analyst_score": -20.0,
-   "composite": 52.1,
+   "composite": 52.4,
    "last_alert": "2026-09-30 19:32",
    "last_alert_composite": 88.8,
    "target_history": [
@@ -15498,7 +15506,7 @@
    "prev_status": "watch",
    "earnings_date": "2026-12-09",
    "days_to_earnings": 7,
-   "stop_price": 203.24,
+   "stop_price": 204.16,
    "stop_pct": 8.0
   },
   "CPT": {
@@ -16092,7 +16100,7 @@
   "COF": {
    "status": "watch",
    "analyst_score": -2.0,
-   "composite": 57.2,
+   "composite": 56.7,
    "last_alert": null,
    "last_alert_composite": null,
    "target_history": [
@@ -16121,7 +16129,7 @@
    "prev_status": "watch",
    "earnings_date": "2027-01-19",
    "days_to_earnings": 48,
-   "stop_price": 170.98,
+   "stop_price": 170.18,
    "stop_pct": 8.0
   },
   "GEN": {
@@ -16960,7 +16968,7 @@
    "prev_status": "watch",
    "earnings_date": "2026-12-02",
    "days_to_earnings": 0,
-   "stop_price": 176.33,
+   "stop_price": 176.26,
    "stop_pct": 8.9
   },
   "RF": {
@@ -17644,7 +17652,7 @@
   "HPE": {
    "status": "triggered",
    "analyst_score": 23.0,
-   "composite": 83.7,
+   "composite": 83.8,
    "last_alert": "2026-12-02 14:37",
    "last_alert_composite": 83.4,
    "target_history": [
@@ -17709,7 +17717,7 @@
    "prev_status": "triggered",
    "earnings_date": "2027-03-02",
    "days_to_earnings": 90,
-   "stop_price": 35.99,
+   "stop_price": 35.8,
    "stop_pct": 21.7
   },
   "DOC": {
@@ -18014,7 +18022,7 @@
   "NOW": {
    "status": "watch",
    "analyst_score": -8.0,
-   "composite": 58.1,
+   "composite": 58.4,
    "last_alert": "2026-11-04 20:52",
    "last_alert_composite": 73.8,
    "target_history": [
@@ -18063,13 +18071,13 @@
    "prev_status": "watch",
    "earnings_date": "2027-01-27",
    "days_to_earnings": 56,
-   "stop_price": 82.38,
+   "stop_price": 82.88,
    "stop_pct": 8.0
   },
   "NVDA": {
    "status": "watch",
    "analyst_score": -50.0,
-   "composite": 52.6,
+   "composite": 53.0,
    "last_alert": null,
    "last_alert_composite": null,
    "target_history": [
@@ -18110,13 +18118,13 @@
    "prev_status": "watch",
    "earnings_date": "2027-02-24",
    "days_to_earnings": 84,
-   "stop_price": 112.76,
+   "stop_price": 113.61,
    "stop_pct": 25.0
   },
   "NTAP": {
    "status": "watch",
    "analyst_score": 15.0,
-   "composite": 66.5,
+   "composite": 66.1,
    "last_alert": null,
    "last_alert_composite": null,
    "target_history": [
@@ -18161,13 +18169,13 @@
    "prev_status": "watch",
    "earnings_date": "2027-03-04",
    "days_to_earnings": 92,
-   "stop_price": 146.12,
-   "stop_pct": 13.8
+   "stop_price": 144.99,
+   "stop_pct": 13.9
   },
   "ADM": {
    "status": "triggered",
    "analyst_score": 7.0,
-   "composite": 62.0,
+   "composite": 61.8,
    "last_alert": "2026-12-02 14:37",
    "last_alert_composite": 61.7,
    "target_history": [
@@ -18208,13 +18216,13 @@
    "prev_status": "triggered",
    "earnings_date": "2027-02-02",
    "days_to_earnings": 62,
-   "stop_price": 62.98,
+   "stop_price": 62.89,
    "stop_pct": 8.0
   },
   "ZBRA": {
    "status": "triggered",
    "analyst_score": 28.0,
-   "composite": 85.5,
+   "composite": 85.2,
    "last_alert": "2026-12-02 14:37",
    "last_alert_composite": 84.1,
    "target_history": [
@@ -18255,7 +18263,7 @@
    "prev_status": "triggered",
    "earnings_date": "2027-02-09",
    "days_to_earnings": 69,
-   "stop_price": 305.15,
+   "stop_price": 304.32,
    "stop_pct": 8.0
   },
   "ORCL": {
@@ -18327,7 +18335,7 @@
   "TRMB": {
    "status": "watch",
    "analyst_score": -62.0,
-   "composite": 51.1,
+   "composite": 50.8,
    "last_alert": null,
    "last_alert_composite": null,
    "target_history": [
@@ -18364,7 +18372,7 @@
    "prev_status": "watch",
    "earnings_date": "2027-02-09",
    "days_to_earnings": 69,
-   "stop_price": 48.09,
+   "stop_price": 48.0,
    "stop_pct": 13.3
   },
   "PLTR": {
@@ -18409,7 +18417,7 @@
   "MPC": {
    "status": "watch",
    "analyst_score": -7.0,
-   "composite": 68.1,
+   "composite": 68.2,
    "last_alert": "2026-11-10 20:56",
    "last_alert_composite": 81.6,
    "target_history": [
@@ -18442,7 +18450,7 @@
    "prev_status": "watch",
    "earnings_date": "2027-02-02",
    "days_to_earnings": 62,
-   "stop_price": 345.77,
+   "stop_price": 344.56,
    "stop_pct": 9.8
   },
   "DVN": {
@@ -18535,9 +18543,9 @@
    "stop_pct": 8.8
   },
   "NWS": {
-   "status": "triggered",
+   "status": "watch",
    "analyst_score": 12.0,
-   "composite": 69.5,
+   "composite": 61.6,
    "last_alert": "2026-12-02 15:32",
    "last_alert_composite": 69.5,
    "target_history": [],
@@ -18547,19 +18555,19 @@
     "dip": true,
     "foundation": true,
     "analyst_turn": true,
-    "rising": true
+    "rising": false
    },
    "last_seen": "2026-12-02 open+1h",
-   "prev_status": "watch",
+   "prev_status": "triggered",
    "earnings_date": "2027-02-04",
    "days_to_earnings": 64,
-   "stop_price": 25.75,
+   "stop_price": 25.72,
    "stop_pct": 10.6
   },
   "NWSA": {
    "status": "watch",
    "analyst_score": 12.0,
-   "composite": 62.3,
+   "composite": 62.2,
    "last_alert": null,
    "last_alert_composite": null,
    "target_history": [
@@ -18584,7 +18592,7 @@
    "prev_status": "watch",
    "earnings_date": "2027-02-04",
    "days_to_earnings": 64,
-   "stop_price": 23.27,
+   "stop_price": 23.25,
    "stop_pct": 10.3
   },
   "FANG": {
@@ -18617,7 +18625,7 @@
   "WSM": {
    "status": "watch",
    "analyst_score": 16.0,
-   "composite": 61.3,
+   "composite": 61.4,
    "last_alert": null,
    "last_alert_composite": null,
    "target_history": [
@@ -18638,13 +18646,13 @@
    "prev_status": "watch",
    "earnings_date": "2027-03-17",
    "days_to_earnings": 105,
-   "stop_price": 172.14,
+   "stop_price": 171.84,
    "stop_pct": 13.0
   },
   "WDAY": {
    "status": "watch",
    "analyst_score": 0.0,
-   "composite": 58.2,
+   "composite": 58.5,
    "last_alert": null,
    "last_alert_composite": null,
    "target_history": [
@@ -18665,13 +18673,13 @@
    "prev_status": "watch",
    "earnings_date": "2027-02-23",
    "days_to_earnings": 83,
-   "stop_price": 159.48,
+   "stop_price": 160.7,
    "stop_pct": 8.0
   },
   "VEEV": {
    "status": "watch",
    "analyst_score": 42.0,
-   "composite": 82.1,
+   "composite": 82.2,
    "last_alert": null,
    "last_alert_composite": null,
    "target_history": [
@@ -18692,15 +18700,15 @@
    "prev_status": "watch",
    "earnings_date": "2026-12-03",
    "days_to_earnings": 1,
-   "stop_price": 248.19,
+   "stop_price": 248.44,
    "stop_pct": 8.0
   },
   "GDDY": {
-   "status": "watch",
+   "status": "triggered",
    "analyst_score": 7.0,
-   "composite": 57.9,
-   "last_alert": null,
-   "last_alert_composite": null,
+   "composite": 67.3,
+   "last_alert": "2026-12-02 15:59",
+   "last_alert_composite": 67.3,
    "target_history": [
     {
      "d": "2026-12-02",
@@ -18713,13 +18721,13 @@
     "dip": true,
     "foundation": true,
     "analyst_turn": true,
-    "rising": false
+    "rising": true
    },
    "last_seen": "2026-12-02 open+1h",
    "prev_status": "watch",
    "earnings_date": "2027-02-25",
    "days_to_earnings": 85,
-   "stop_price": 93.64,
+   "stop_price": 95.42,
    "stop_pct": 8.0
   },
   "UNH": {
@@ -18756,7 +18764,7 @@
    "prev_status": "watch",
    "earnings_date": "2027-03-04",
    "days_to_earnings": 92,
-   "stop_price": 192.76,
+   "stop_price": 192.83,
    "stop_pct": 8.6
   },
   "CI": {
@@ -18815,16 +18823,6 @@
   }
  },
  "runs": [
-  {
-   "date": "2026-10-06",
-   "label": "close-1h",
-   "at": "2026-10-06T19:38:24.705085",
-   "dippers": 80,
-   "watch": 58,
-   "triggered": 5,
-   "alerted": 5,
-   "emailed": true
-  },
   {
    "date": "2026-10-09",
    "label": "close-1h",
@@ -19113,6 +19111,16 @@
    "watch": 30,
    "triggered": 12,
    "alerted": 2,
+   "emailed": true
+  },
+  {
+   "date": "2026-12-02",
+   "label": "open+1h",
+   "at": "2026-12-02T15:59:13.812212",
+   "dippers": 49,
+   "watch": 30,
+   "triggered": 11,
+   "alerted": 1,
    "emailed": true
   }
  ],
